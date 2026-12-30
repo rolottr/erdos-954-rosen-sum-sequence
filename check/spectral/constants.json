@@ -1,0 +1,15 @@
+{
+  "script_sha256": "3167df35d0848fc4d4e0e2f3d48d449cb1750f6dd521b57597366d1d021915e0",
+  "constants": {
+    "limit": "65536",
+    "terms": "406",
+    "peak": "203",
+    "cutoff": "11534336",
+    "length": "5410",
+    "low": "504",
+    "high": "540",
+    "floor20": "521",
+    "floor21": "863",
+    "floor22": "964"
+  }
+}

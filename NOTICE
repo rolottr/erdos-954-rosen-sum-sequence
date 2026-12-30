@@ -1,0 +1,22 @@
+Erdős #954 — Rosen's greedy pair count
+Copyright 2026 Nicolas Fernando Martini <nmartini.dev@gmail.com>
+Licensed under the Apache License, Version 2.0.
+
+Fourier.lean adapts the power series, window and Parseval arguments in
+Rosen954/Base.lean and Rosen954/Cluster.lean from Dominik-O22/erdos954-lean.
+Copyright 2026 Dominik-O22, licensed under Apache-2.0.
+https://github.com/Dominik-O22/erdos954-lean/tree/0f8896209e58391a9b209720db4155982dcc926e
+The adaptation uses local sequence proofs and omits the gap and clustering
+bounds. The upstream project credits LordMike for its earlier reduction.
+
+Upstream.lean adapts FormalConjectures/ErdosProblems/954.lean.
+Copyright 2026 The Formal Conjectures Authors. Licensed under Apache-2.0.
+https://github.com/google-deepmind/formal-conjectures/tree/d3b74b2516d5aff14ed558968a7459b6718af234
+The import and attributes have been adjusted for Mathlib. The three
+problem statements are preserved as propositions without assumed proofs.
+
+Mathematical credits
+Formal Conjectures PR 8324 (alpalbayrak91-boop) gives strict increase
+and the lower bound. Dominik-O22 establishes equality at sequence terms.
+Javi Lopez credits DavidS416, following jgabel27, for the triangular
+jump argument used in Packing.lean. See PRIOR_WORK.md for sources.
